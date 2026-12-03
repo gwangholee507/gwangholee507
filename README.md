@@ -36,9 +36,9 @@
 - Rubik Pi 3 보드의 NPU에서 Whisper 한국어 모델을 돌려, **인터넷 없이** 실시간 자막과 기록을 보여 주는 음성 기록기
 - **SSE** 실시간 자막 스트림 + `Last-Event-ID` 이어 받기, STT를 어댑터 뒤에 두고 mock으로 전체 흐름부터 완성
 - 서버 재시작 후 정상 복귀 시간 **14초 → 0~1초**, 확정 문장 **로그 = 화면 = DB 16/16 일치**
-- 📦 [GitHub](https://github.com/khu-cse-capstone-26h2-transcriber/web-app) · 📄 [상세](https://app.notion.com/p/On-Device-Speech-Transcriber-416a1ef891b38054b380cd1a8530c5c2) · 🎬 [시연 영상](https://github.com/gwangholee507/gwangholee507/blob/main/assets/capstone-demo.mp4)
+- 📦 [GitHub](https://github.com/khu-cse-capstone-26h2-transcriber/web-app) · 📄 [상세](https://app.notion.com/p/On-Device-Speech-Transcriber-416a1ef891b38054b380cd1a8530c5c2)
 
-<a href="https://github.com/gwangholee507/gwangholee507/blob/main/assets/capstone-demo.mp4"><img src="assets/capstone-demo-poster.jpg" width="480" alt="On-Device Speech Transcriber 시연 영상 (클릭하면 재생)"/></a>
+https://github.com/user-attachments/assets/2c22b87e-7761-4c99-996b-3bc2d006d707
 
 ### 🎨 Promboard — 비전문가용 AI 이미지 · 영상 제작 데스크톱 앱
 `2026.09 ~ 2026.10` · **4인 팀 (백엔드)** · `Node.js` `TypeScript` `Python` `Electron` `SQLite`
